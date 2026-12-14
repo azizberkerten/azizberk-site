@@ -2286,9 +2286,9 @@
           <div class="relative overflow-hidden aspect-square bg-black">
             <img src="${item.image}" alt="${item.title} — ${item.role}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" />
           </div>
-          <div class="p-3.5 border-t-2 border-black flex-1 flex flex-col justify-between gap-1.5">
-            <p class="text-[13px] font-bold leading-snug text-black">${item.title}</p>
-            <p class="text-xs font-medium text-black/75">${item.role}</p>
+          <div class="p-2 sm:p-3.5 border-t-2 border-black flex-1 flex flex-col justify-between gap-1.5">
+            <p class="text-[11px] sm:text-[13px] font-bold leading-snug text-black">${item.title}</p>
+            <p class="hidden sm:block text-xs font-medium text-black/75">${item.role}</p>
           </div>
         </article>
       `).join('');
